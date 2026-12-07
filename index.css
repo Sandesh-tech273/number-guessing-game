@@ -1,0 +1,53 @@
+body{
+    background-color: gray;
+    height: 100vh; 
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;  
+}
+
+
+.take-input{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: red;
+}
+
+#display{
+    color:blue;
+}
+
+#parent{
+    display: flex;
+    justify-content: center;
+}
+
+#over{
+    color: white;
+    background-color: black;
+    display: none;
+    width: 120px;
+    justify-content: center;
+}
+
+#attempt{
+    color:rgb(13, 223, 13);
+}
+
+#enter{
+    color:red;
+    font-weight: bold;
+}
+
+#win-image{
+    height: 100px;
+    width: 100px;
+    display: none;
+}
+
+#lose-image{
+    height: 100px;
+    width: 100px;
+    display: none;
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div id="parent">
+    <button id="over"></button>
+    </div>
+    <br>
+    <br>
+    <div class="take-input">
+    <p id="enter"></p>
+    <div>
+    <input type="number" id="userNum" placeholder="Enter a number"> 
+    <button id="click" onclick="take()">Send</button>
+    </div>
+     <p id="display"></p>
+     <p id="guess-result"></p>
+     <img src="https://img.magnific.com/premium-vector/celebratory-emoji-with-party-hat-noisemaker_970692-3555.jpg?semt=ais_hybrid&w=740&q=80" id="win-image" alt="congrats image">
+     <img src="https://png.pngtree.com/png-vector/20250708/ourmid/pngtree-sad-emoji-face-design-yellow-color-png-image_16723800.webp" id="lose-image"  alt="sad image">
+     <p id="attempt">Attempt:<span id="num"> 3</span></p>
+     <button onclick="restart()">Restart</button>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

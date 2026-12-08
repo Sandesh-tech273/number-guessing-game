@@ -50,6 +50,7 @@ body{
     height: 100px;
     width: 100px;
     display: none;
+<<<<<<< HEAD
 }
 
 .scores{
@@ -60,4 +61,6 @@ body{
 
 #retrieve{
     height: 0px;
+=======
+>>>>>>> 94e32986476b01cbe02a2dabb87418eae1465ba1
 }
